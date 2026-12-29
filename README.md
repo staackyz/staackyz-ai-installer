@@ -22,7 +22,33 @@ Para conferir antes, cada versão mostra em [Releases](../../releases) o código
 Get-FileHash "Instalar-Staackyz-AI.exe"
 ```
 
+## No terminal, em Linux, Mac e servidores
+
+As mesmas conversas e as mesmas IAs, sem janela. Serve para o seu computador e para um servidor por SSH.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/staackyz/staackyz-ai-installer/main/terminal.sh | sh
+```
+
+Depois entre na pasta do projeto e escreva `staackyz`. Na primeira vez ele mostra o código do computador e pede a sua chave de acesso. Cada computador tem o seu código, então um servidor precisa de uma chave própria.
+
+| Comando                | O que faz                                               |
+| ---------------------- | ------------------------------------------------------- |
+| `staackyz`             | Abre a conversa na pasta em que você está               |
+| `staackyz -c`          | Segue a última conversa da pasta                        |
+| `staackyz -p "pedido"` | Responde e sai, bom para scripts                        |
+| `staackyz conectar`    | Entra em uma assinatura ou guarda a chave de um serviço |
+| `staackyz atualizar`   | Instala a versão mais nova                              |
+
+Tudo fica na sua pasta de usuário e não pede senha de administrador. Num servidor, abra dentro do `tmux`, assim o trabalho segue mesmo se a conexão cair.
+
+As chaves dos serviços ficam cifradas no disco e só o seu usuário lê os arquivos. Quem consegue entrar como você no servidor também consegue usá-las, então prefira um usuário só seu.
+
+Para tirar, apague `~/.local/share/staackyz` e `~/.local/bin/staackyz`. Suas conversas ficam em `~/.staackyz`.
+
 ## Atualizações
+
+No terminal ele avisa quando sai uma versão, e quem instala é você, com `staackyz atualizar`.
 
 O app olha esta página de tempos em tempos e baixa a versão nova sozinho. Quem escolhe a hora de reiniciar é você, e dá para mudar isso em Configurações, Sobre.
 
