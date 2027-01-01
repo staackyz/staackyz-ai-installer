@@ -2,9 +2,9 @@
 # Installs Staackyz AI for the terminal, in Linux and Mac. It only touches the folder of who runs it.
 set -eu
 
-VERSION=0.3.47
-URL=https://github.com/staackyz/staackyz-ai-installer/releases/download/v0.3.47/staackyz-terminal.tar.gz
-SHA256=2aa57c66bcd12f61f9ded8afebb4459a05d1ef49b11ae6f05a301c78f69921a3
+VERSION=0.3.48
+URL=https://github.com/staackyz/staackyz-ai-installer/releases/download/v0.3.48/staackyz-terminal.tar.gz
+SHA256=e6096a4fc9660d7041c62b9e9cc5bf20793bb489975f116a0edb0ec7d0bee896
 NODE=v24.24.0
 
 house=${XDG_DATA_HOME:-$HOME/.local/share}/staackyz
